@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="387" viewBox="0 0 960 387" role="img" aria-labelledby="title desc">
+<title id="title">Cloud deployment pipeline</title><desc id="desc">The recorded selected checkpoint was exported, packaged and tested through a historical TensorFlow Serving deployment on Azure Container Instances.</desc>
+<rect width="959" height="386" x="0.5" y="0.5" fill="#ffffff" rx="12" stroke="#d8e2eb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34.00" y="44.00" font-size="27" fill="#172b4d" font-weight="700" text-anchor="start">Cloud deployment pipeline</text>
+<text x="34.00" y="70.00" font-size="15" fill="#4d627b" font-weight="400" text-anchor="start">Historical research deployment · no live endpoint</text>
+<rect x="34.00" y="111.00" width="168.00" height="109.00" rx="8" fill="#f6f9fc" stroke="#d8e2eb"/>
+<rect x="34.00" y="111.00" width="168.00" height="7.00" rx="3" fill="#2855a6" stroke="none"/>
+<text x="118.00" y="146.00" font-size="16" fill="#172b4d" font-weight="700" text-anchor="middle">SavedModel</text>
+<text x="118.00" y="171.00" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">Epoch 8 weights</text>
+<text x="118.00" y="193.00" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">TensorFlow export</text>
+<line x1="204.00" y1="165.00" x2="213.00" y2="165.00" stroke="#4d627b" stroke-width="1.8"/>
+<line x1="208.00" y1="161.00" x2="213.00" y2="165.00" stroke="#4d627b" stroke-width="1.8"/>
+<line x1="208.00" y1="169.00" x2="213.00" y2="165.00" stroke="#4d627b" stroke-width="1.8"/>
+<rect x="215.00" y="111.00" width="168.00" height="109.00" rx="8" fill="#f6f9fc" stroke="#d8e2eb"/>
+<rect x="215.00" y="111.00" width="168.00" height="7.00" rx="3" fill="#2855a6" stroke="none"/>
+<text x="299.00" y="146.00" font-size="16" fill="#172b4d" font-weight="700" text-anchor="middle">Local serving</text>
+<text x="299.00" y="171.00" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">TensorFlow Serving</text>
+<text x="299.00" y="193.00" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">Local model test</text>
+<line x1="385.00" y1="165.00" x2="394.00" y2="165.00" stroke="#4d627b" stroke-width="1.8"/>
+<line x1="389.00" y1="161.00" x2="394.00" y2="165.00" stroke="#4d627b" stroke-width="1.8"/>
+<line x1="389.00" y1="169.00" x2="394.00" y2="165.00" stroke="#4d627b" stroke-width="1.8"/>
+<rect x="396.00" y="111.00" width="168.00" height="109.00" rx="8" fill="#f6f9fc" stroke="#d8e2eb"/>
+<rect x="396.00" y="111.00" width="168.00" height="7.00" rx="3" fill="#2855a6" stroke="none"/>
+<text x="480.00" y="146.00" font-size="16" fill="#172b4d" font-weight="700" text-anchor="middle">Docker image</text>
+<text x="480.00" y="171.00" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">Package model</text>
+<text x="480.00" y="193.00" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">Container image</text>
+<line x1="566.00" y1="165.00" x2="575.00" y2="165.00" stroke="#4d627b" stroke-width="1.8"/>
+<line x1="570.00" y1="161.00" x2="575.00" y2="165.00" stroke="#4d627b" stroke-width="1.8"/>
+<line x1="570.00" y1="169.00" x2="575.00" y2="165.00" stroke="#4d627b" stroke-width="1.8"/>
+<rect x="577.00" y="111.00" width="168.00" height="109.00" rx="8" fill="#f6f9fc" stroke="#d8e2eb"/>
+<rect x="577.00" y="111.00" width="168.00" height="7.00" rx="3" fill="#2855a6" stroke="none"/>
+<text x="661.00" y="146.00" font-size="16" fill="#172b4d" font-weight="700" text-anchor="middle">Azure registry</text>
+<text x="661.00" y="171.00" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">Container Registry</text>
+<text x="661.00" y="193.00" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">Image push</text>
+<line x1="747.00" y1="165.00" x2="756.00" y2="165.00" stroke="#4d627b" stroke-width="1.8"/>
+<line x1="751.00" y1="161.00" x2="756.00" y2="165.00" stroke="#4d627b" stroke-width="1.8"/>
+<line x1="751.00" y1="169.00" x2="756.00" y2="165.00" stroke="#4d627b" stroke-width="1.8"/>
+<rect x="758.00" y="111.00" width="168.00" height="109.00" rx="8" fill="#f6f9fc" stroke="#d8e2eb"/>
+<rect x="758.00" y="111.00" width="168.00" height="7.00" rx="3" fill="#087f8c" stroke="none"/>
+<text x="842.00" y="146.00" font-size="16" fill="#172b4d" font-weight="700" text-anchor="middle">Azure instance</text>
+<text x="842.00" y="171.00" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">Container Instances</text>
+<text x="842.00" y="193.00" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">1 vCPU · 1.5 GiB RAM</text>
+<line x1="34.00" y1="244.00" x2="926.00" y2="244.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="34.00" y="275.00" font-size="16" fill="#172b4d" font-weight="700" text-anchor="start">Reserved query pool</text>
+<text x="34.00" y="300.00" font-size="14" fill="#4d627b" font-weight="400" text-anchor="start">9 images per recorded label · same RGB preprocessing</text>
+<text x="926.00" y="278.00" font-size="24" fill="#087f8c" font-weight="700" text-anchor="end">17/18 correct</text>
+<text x="926.00" y="303.00" font-size="15" fill="#4d627b" font-weight="400" text-anchor="end">94.44% accuracy</text>
+<rect x="34.00" y="330.00" width="892.00" height="36.00" rx="6" fill="#edf5f6" stroke="none"/>
+<text x="48.00" y="353.00" font-size="14" fill="#172b4d" font-weight="700" text-anchor="start">The cloud test established successful prediction serving, not population-wide generalisation.</text>
+</g></svg>

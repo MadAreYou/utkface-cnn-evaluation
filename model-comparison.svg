@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="452" viewBox="0 0 960 452" role="img" aria-labelledby="title desc">
+<title id="title">CNN topology comparison</title><desc id="desc">Minimum validation loss, associated accuracy and parameter count for each recorded configuration.</desc>
+<rect width="959" height="451" x="0.5" y="0.5" fill="#ffffff" rx="12" stroke="#d8e2eb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34.00" y="44.00" font-size="27" fill="#172b4d" font-weight="700" text-anchor="start">CNN topology comparison</text>
+<text x="34.00" y="70.00" font-size="15" fill="#4d627b" font-weight="400" text-anchor="start">Fixed training and validation pools · 10 epochs · best-loss checkpoint</text>
+<text x="34.00" y="108.00" font-size="15" fill="#172b4d" font-weight="700" text-anchor="start">Configuration</text>
+<text x="260.00" y="108.00" font-size="15" fill="#172b4d" font-weight="700" text-anchor="start">Validation loss ↓</text>
+<text x="633.00" y="108.00" font-size="15" fill="#172b4d" font-weight="700" text-anchor="start">Accuracy ↑</text>
+<text x="926.00" y="108.00" font-size="15" fill="#172b4d" font-weight="700" text-anchor="end">Parameters</text>
+<line x1="260.00" y1="144.00" x2="260.00" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="260.00" y="135.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">0.00</text>
+<line x1="315.00" y1="144.00" x2="315.00" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="315.00" y="135.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">0.05</text>
+<line x1="370.00" y1="144.00" x2="370.00" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="370.00" y="135.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">0.10</text>
+<line x1="425.00" y1="144.00" x2="425.00" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="425.00" y="135.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">0.15</text>
+<line x1="480.00" y1="144.00" x2="480.00" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="480.00" y="135.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">0.20</text>
+<line x1="535.00" y1="144.00" x2="535.00" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="535.00" y="135.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">0.25</text>
+<line x1="633.00" y1="144.00" x2="633.00" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="633.00" y="135.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">0%</text>
+<line x1="712.00" y1="144.00" x2="712.00" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="712.00" y="135.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">50%</text>
+<line x1="791.00" y1="144.00" x2="791.00" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="791.00" y="135.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">100%</text>
+<text x="34.00" y="165.00" font-size="15" fill="#172b4d" font-weight="400" text-anchor="start">Baseline</text>
+<text x="34.00" y="184.00" font-size="12" fill="#4d627b" font-weight="400" text-anchor="start">Epoch 8</text>
+<rect x="260.00" y="159.00" width="275.00" height="15.00" rx="4" fill="#e9eff4" stroke="none"/>
+<rect x="260.00" y="159.00" width="209.94" height="15.00" rx="4" fill="#2855a6" stroke="none"/>
+<text x="547.00" y="171.00" font-size="14" fill="#2855a6" font-weight="400" text-anchor="start">0.1909</text>
+<rect x="633.00" y="159.00" width="158.00" height="15.00" rx="4" fill="#e9eff4" stroke="none"/>
+<rect x="633.00" y="159.00" width="148.52" height="15.00" rx="4" fill="#2855a6" stroke="none"/>
+<text x="799.00" y="171.00" font-size="13" fill="#2855a6" font-weight="400" text-anchor="start">94%</text>
+<text x="926.00" y="171.00" font-size="14" fill="#172b4d" font-weight="400" text-anchor="end">325,138</text>
+<text x="34.00" y="220.00" font-size="15" fill="#172b4d" font-weight="400" text-anchor="start">Extra convolution</text>
+<text x="34.00" y="239.00" font-size="12" fill="#4d627b" font-weight="400" text-anchor="start">Epoch 10</text>
+<rect x="260.00" y="214.00" width="275.00" height="15.00" rx="4" fill="#e9eff4" stroke="none"/>
+<rect x="260.00" y="214.00" width="215.29" height="15.00" rx="4" fill="#2855a6" stroke="none"/>
+<text x="547.00" y="226.00" font-size="14" fill="#2855a6" font-weight="400" text-anchor="start">0.1957</text>
+<rect x="633.00" y="214.00" width="158.00" height="15.00" rx="4" fill="#e9eff4" stroke="none"/>
+<rect x="633.00" y="214.00" width="145.36" height="15.00" rx="4" fill="#2855a6" stroke="none"/>
+<text x="799.00" y="226.00" font-size="13" fill="#2855a6" font-weight="400" text-anchor="start">92%</text>
+<text x="926.00" y="226.00" font-size="14" fill="#172b4d" font-weight="400" text-anchor="end">334,386</text>
+<rect x="25.00" y="257.00" width="910.00" height="48.00" rx="5" fill="#edf5f6" stroke="none"/>
+<text x="34.00" y="275.00" font-size="15" fill="#172b4d" font-weight="700" text-anchor="start">Wider first convolution</text>
+<text x="34.00" y="294.00" font-size="12" fill="#087f8c" font-weight="400" text-anchor="start">Epoch 10 · selected</text>
+<rect x="260.00" y="269.00" width="275.00" height="15.00" rx="4" fill="#e9eff4" stroke="none"/>
+<rect x="260.00" y="269.00" width="200.08" height="15.00" rx="4" fill="#087f8c" stroke="none"/>
+<text x="547.00" y="281.00" font-size="14" fill="#087f8c" font-weight="700" text-anchor="start">0.1819</text>
+<rect x="633.00" y="269.00" width="158.00" height="15.00" rx="4" fill="#e9eff4" stroke="none"/>
+<rect x="633.00" y="269.00" width="146.94" height="15.00" rx="4" fill="#087f8c" stroke="none"/>
+<text x="799.00" y="281.00" font-size="13" fill="#087f8c" font-weight="700" text-anchor="start">93%</text>
+<text x="926.00" y="281.00" font-size="14" fill="#172b4d" font-weight="700" text-anchor="end">330,194</text>
+<text x="34.00" y="330.00" font-size="15" fill="#172b4d" font-weight="400" text-anchor="start">Wider dense layer</text>
+<text x="34.00" y="349.00" font-size="12" fill="#4d627b" font-weight="400" text-anchor="start">Epoch 10</text>
+<rect x="260.00" y="324.00" width="275.00" height="15.00" rx="4" fill="#e9eff4" stroke="none"/>
+<rect x="260.00" y="324.00" width="232.05" height="15.00" rx="4" fill="#2855a6" stroke="none"/>
+<text x="547.00" y="336.00" font-size="14" fill="#2855a6" font-weight="400" text-anchor="start">0.2110</text>
+<rect x="633.00" y="324.00" width="158.00" height="15.00" rx="4" fill="#e9eff4" stroke="none"/>
+<rect x="633.00" y="324.00" width="142.20" height="15.00" rx="4" fill="#2855a6" stroke="none"/>
+<text x="799.00" y="336.00" font-size="13" fill="#2855a6" font-weight="400" text-anchor="start">90%</text>
+<text x="926.00" y="336.00" font-size="14" fill="#172b4d" font-weight="400" text-anchor="end">645,186</text>
+<rect x="34.00" y="383.00" width="892.00" height="36.00" rx="6" fill="#edf5f6" stroke="none"/>
+<text x="48.00" y="406.00" font-size="14" fill="#172b4d" font-weight="700" text-anchor="start">Wider first convolution had the lowest validation loss of the four topologies.</text>
+</g></svg>

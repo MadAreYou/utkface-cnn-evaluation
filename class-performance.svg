@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="403" viewBox="0 0 960 403" role="img" aria-labelledby="title desc">
+<title id="title">Accuracy by recorded label</title><desc id="desc">Class-specific recall and overall accuracy across the three disjoint evaluation pools, with counts and zero-based bars.</desc>
+<rect width="959" height="402" x="0.5" y="0.5" fill="#ffffff" rx="12" stroke="#d8e2eb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34.00" y="44.00" font-size="27" fill="#172b4d" font-weight="700" text-anchor="start">Accuracy by recorded label</text>
+<text x="34.00" y="70.00" font-size="15" fill="#4d627b" font-weight="400" text-anchor="start">Separate evaluation pools · denominators shown · dataset labels, not gender identity</text>
+<text x="34.00" y="113.00" font-size="17" fill="#172b4d" font-weight="700" text-anchor="start">Held-out evaluation</text>
+<text x="34.00" y="135.00" font-size="13" fill="#4d627b" font-weight="400" text-anchor="start">115/120 overall · 95.83%</text>
+<text x="34.00" y="169.00" font-size="14" fill="#172b4d" font-weight="700" text-anchor="start">Male label</text>
+<text x="310.00" y="169.00" font-size="13" fill="#2855a6" font-weight="700" text-anchor="end">55/60 · 91.67%</text>
+<rect x="34.00" y="180.00" width="276.00" height="16.00" rx="4" fill="#e9eff4" stroke="none"/>
+<rect x="34.00" y="180.00" width="253.00" height="16.00" rx="4" fill="#2855a6" stroke="none"/>
+<text x="34.00" y="238.00" font-size="14" fill="#172b4d" font-weight="700" text-anchor="start">Female label</text>
+<text x="310.00" y="238.00" font-size="13" fill="#087f8c" font-weight="700" text-anchor="end">60/60 · 100.00%</text>
+<rect x="34.00" y="249.00" width="276.00" height="16.00" rx="4" fill="#e9eff4" stroke="none"/>
+<rect x="34.00" y="249.00" width="276.00" height="16.00" rx="4" fill="#087f8c" stroke="none"/>
+<text x="34.00" y="285.00" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">0%</text>
+<text x="172.00" y="285.00" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">50%</text>
+<text x="310.00" y="285.00" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">100%</text>
+<line x1="34.00" y1="268.00" x2="310.00" y2="268.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="34.00" y="318.00" font-size="13" fill="#4d627b" font-weight="400" text-anchor="start">120 total images</text>
+<text x="341.00" y="113.00" font-size="17" fill="#172b4d" font-weight="700" text-anchor="start">Saliency-analysis pool</text>
+<text x="341.00" y="135.00" font-size="13" fill="#4d627b" font-weight="400" text-anchor="start">12/12 overall · 100.00%</text>
+<text x="341.00" y="169.00" font-size="14" fill="#172b4d" font-weight="700" text-anchor="start">Male label</text>
+<text x="617.00" y="169.00" font-size="13" fill="#2855a6" font-weight="700" text-anchor="end">6/6 · 100.00%</text>
+<rect x="341.00" y="180.00" width="276.00" height="16.00" rx="4" fill="#e9eff4" stroke="none"/>
+<rect x="341.00" y="180.00" width="276.00" height="16.00" rx="4" fill="#2855a6" stroke="none"/>
+<text x="341.00" y="238.00" font-size="14" fill="#172b4d" font-weight="700" text-anchor="start">Female label</text>
+<text x="617.00" y="238.00" font-size="13" fill="#087f8c" font-weight="700" text-anchor="end">6/6 · 100.00%</text>
+<rect x="341.00" y="249.00" width="276.00" height="16.00" rx="4" fill="#e9eff4" stroke="none"/>
+<rect x="341.00" y="249.00" width="276.00" height="16.00" rx="4" fill="#087f8c" stroke="none"/>
+<text x="341.00" y="285.00" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">0%</text>
+<text x="479.00" y="285.00" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">50%</text>
+<text x="617.00" y="285.00" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">100%</text>
+<line x1="341.00" y1="268.00" x2="617.00" y2="268.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="341.00" y="318.00" font-size="13" fill="#4d627b" font-weight="400" text-anchor="start">12 total images</text>
+<text x="648.00" y="113.00" font-size="17" fill="#172b4d" font-weight="700" text-anchor="start">Azure inference</text>
+<text x="648.00" y="135.00" font-size="13" fill="#4d627b" font-weight="400" text-anchor="start">17/18 overall · 94.44%</text>
+<text x="648.00" y="169.00" font-size="14" fill="#172b4d" font-weight="700" text-anchor="start">Male label</text>
+<text x="924.00" y="169.00" font-size="13" fill="#2855a6" font-weight="700" text-anchor="end">8/9 · 88.89%</text>
+<rect x="648.00" y="180.00" width="276.00" height="16.00" rx="4" fill="#e9eff4" stroke="none"/>
+<rect x="648.00" y="180.00" width="245.33" height="16.00" rx="4" fill="#2855a6" stroke="none"/>
+<text x="648.00" y="238.00" font-size="14" fill="#172b4d" font-weight="700" text-anchor="start">Female label</text>
+<text x="924.00" y="238.00" font-size="13" fill="#087f8c" font-weight="700" text-anchor="end">9/9 · 100.00%</text>
+<rect x="648.00" y="249.00" width="276.00" height="16.00" rx="4" fill="#e9eff4" stroke="none"/>
+<rect x="648.00" y="249.00" width="276.00" height="16.00" rx="4" fill="#087f8c" stroke="none"/>
+<text x="648.00" y="285.00" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">0%</text>
+<text x="786.00" y="285.00" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">50%</text>
+<text x="924.00" y="285.00" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">100%</text>
+<line x1="648.00" y1="268.00" x2="924.00" y2="268.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="648.00" y="318.00" font-size="13" fill="#4d627b" font-weight="400" text-anchor="start">18 total images</text>
+<rect x="34.00" y="349.00" width="892.00" height="36.00" rx="6" fill="#edf5f6" stroke="none"/>
+<text x="48.00" y="372.00" font-size="14" fill="#172b4d" font-weight="700" text-anchor="start">Held-out recall gap: 8.33 percentage points. All five held-out errors were male → female labels.</text>
+</g></svg>

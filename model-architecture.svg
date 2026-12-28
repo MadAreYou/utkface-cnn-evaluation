@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="348" viewBox="0 0 960 348" role="img" aria-labelledby="title desc">
+<title id="title">Selected CNN architecture</title><desc id="desc">Sequential CNN: 200 by 200 RGB images, two convolution and pooling blocks, flatten, sixteen-unit dense layer, and two softmax outputs.</desc>
+<rect width="959" height="347" x="0.5" y="0.5" fill="#ffffff" rx="12" stroke="#d8e2eb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34.00" y="44.00" font-size="27" fill="#172b4d" font-weight="700" text-anchor="start">Selected CNN architecture</text>
+<text x="34.00" y="70.00" font-size="15" fill="#4d627b" font-weight="400" text-anchor="start">331,730 trainable parameters · 5 × 5 first kernel · epoch 8 checkpoint</text>
+<rect x="34.00" y="111.00" width="136.00" height="132.00" rx="8" fill="#f6f9fc" stroke="#d8e2eb"/>
+<rect x="34.00" y="111.00" width="136.00" height="7.00" rx="3" fill="#2855a6" stroke="none"/>
+<text x="102.00" y="143.00" font-size="15" fill="#2855a6" font-weight="700" text-anchor="middle">RGB input</text>
+<text x="102.00" y="166.00" font-size="12" fill="#172b4d" font-weight="400" text-anchor="middle">200 × 200 × 3</text>
+<text x="102.00" y="185.00" font-size="12" fill="#172b4d" font-weight="400" text-anchor="middle">Float32 · /255</text>
+<line x1="172.00" y1="177.00" x2="183.00" y2="177.00" stroke="#4d627b" stroke-width="1.8"/>
+<line x1="178.00" y1="173.00" x2="183.00" y2="177.00" stroke="#4d627b" stroke-width="1.8"/>
+<line x1="178.00" y1="181.00" x2="183.00" y2="177.00" stroke="#4d627b" stroke-width="1.8"/>
+<rect x="185.00" y="111.00" width="136.00" height="132.00" rx="8" fill="#f6f9fc" stroke="#d8e2eb"/>
+<rect x="185.00" y="111.00" width="136.00" height="7.00" rx="3" fill="#087f8c" stroke="none"/>
+<text x="253.00" y="143.00" font-size="15" fill="#087f8c" font-weight="700" text-anchor="middle">Convolution 1</text>
+<text x="253.00" y="166.00" font-size="12" fill="#172b4d" font-weight="400" text-anchor="middle">32 filters · 5 × 5</text>
+<text x="253.00" y="185.00" font-size="12" fill="#172b4d" font-weight="400" text-anchor="middle">ReLU · same</text>
+<text x="253.00" y="204.00" font-size="12" fill="#172b4d" font-weight="400" text-anchor="middle">Pool 2 × 2</text>
+<text x="253.00" y="223.00" font-size="12" fill="#172b4d" font-weight="400" text-anchor="middle">100 × 100 × 32</text>
+<line x1="323.00" y1="177.00" x2="334.00" y2="177.00" stroke="#4d627b" stroke-width="1.8"/>
+<line x1="329.00" y1="173.00" x2="334.00" y2="177.00" stroke="#4d627b" stroke-width="1.8"/>
+<line x1="329.00" y1="181.00" x2="334.00" y2="177.00" stroke="#4d627b" stroke-width="1.8"/>
+<rect x="336.00" y="111.00" width="136.00" height="132.00" rx="8" fill="#f6f9fc" stroke="#d8e2eb"/>
+<rect x="336.00" y="111.00" width="136.00" height="7.00" rx="3" fill="#2855a6" stroke="none"/>
+<text x="404.00" y="143.00" font-size="15" fill="#2855a6" font-weight="700" text-anchor="middle">Convolution 2</text>
+<text x="404.00" y="166.00" font-size="12" fill="#172b4d" font-weight="400" text-anchor="middle">32 filters · 3 × 3</text>
+<text x="404.00" y="185.00" font-size="12" fill="#172b4d" font-weight="400" text-anchor="middle">ReLU · same</text>
+<text x="404.00" y="204.00" font-size="12" fill="#172b4d" font-weight="400" text-anchor="middle">Pool 4 × 4</text>
+<text x="404.00" y="223.00" font-size="12" fill="#172b4d" font-weight="400" text-anchor="middle">25 × 25 × 32</text>
+<line x1="474.00" y1="177.00" x2="485.00" y2="177.00" stroke="#4d627b" stroke-width="1.8"/>
+<line x1="480.00" y1="173.00" x2="485.00" y2="177.00" stroke="#4d627b" stroke-width="1.8"/>
+<line x1="480.00" y1="181.00" x2="485.00" y2="177.00" stroke="#4d627b" stroke-width="1.8"/>
+<rect x="487.00" y="111.00" width="136.00" height="132.00" rx="8" fill="#f6f9fc" stroke="#d8e2eb"/>
+<rect x="487.00" y="111.00" width="136.00" height="7.00" rx="3" fill="#2855a6" stroke="none"/>
+<text x="555.00" y="143.00" font-size="15" fill="#2855a6" font-weight="700" text-anchor="middle">Flatten</text>
+<text x="555.00" y="166.00" font-size="12" fill="#172b4d" font-weight="400" text-anchor="middle">20,000 features</text>
+<line x1="625.00" y1="177.00" x2="636.00" y2="177.00" stroke="#4d627b" stroke-width="1.8"/>
+<line x1="631.00" y1="173.00" x2="636.00" y2="177.00" stroke="#4d627b" stroke-width="1.8"/>
+<line x1="631.00" y1="181.00" x2="636.00" y2="177.00" stroke="#4d627b" stroke-width="1.8"/>
+<rect x="638.00" y="111.00" width="136.00" height="132.00" rx="8" fill="#f6f9fc" stroke="#d8e2eb"/>
+<rect x="638.00" y="111.00" width="136.00" height="7.00" rx="3" fill="#2855a6" stroke="none"/>
+<text x="706.00" y="143.00" font-size="15" fill="#2855a6" font-weight="700" text-anchor="middle">Dense</text>
+<text x="706.00" y="166.00" font-size="12" fill="#172b4d" font-weight="400" text-anchor="middle">16 units</text>
+<text x="706.00" y="185.00" font-size="12" fill="#172b4d" font-weight="400" text-anchor="middle">ReLU</text>
+<line x1="776.00" y1="177.00" x2="787.00" y2="177.00" stroke="#4d627b" stroke-width="1.8"/>
+<line x1="782.00" y1="173.00" x2="787.00" y2="177.00" stroke="#4d627b" stroke-width="1.8"/>
+<line x1="782.00" y1="181.00" x2="787.00" y2="177.00" stroke="#4d627b" stroke-width="1.8"/>
+<rect x="789.00" y="111.00" width="136.00" height="132.00" rx="8" fill="#f6f9fc" stroke="#d8e2eb"/>
+<rect x="789.00" y="111.00" width="136.00" height="7.00" rx="3" fill="#087f8c" stroke="none"/>
+<text x="857.00" y="143.00" font-size="15" fill="#087f8c" font-weight="700" text-anchor="middle">Output</text>
+<text x="857.00" y="166.00" font-size="12" fill="#172b4d" font-weight="400" text-anchor="middle">2 units</text>
+<text x="857.00" y="185.00" font-size="12" fill="#172b4d" font-weight="400" text-anchor="middle">Softmax</text>
+<text x="34.00" y="268.00" font-size="14" fill="#4d627b" font-weight="700" text-anchor="start">Feature extraction</text>
+<line x1="35.00" y1="279.00" x2="473.00" y2="279.00" stroke="#d8e2eb" stroke-width="1.5"/>
+<text x="487.00" y="268.00" font-size="14" fill="#4d627b" font-weight="700" text-anchor="start">Classification</text>
+<line x1="488.00" y1="279.00" x2="926.00" y2="279.00" stroke="#d8e2eb" stroke-width="1.5"/>
+<rect x="34.00" y="295.00" width="892.00" height="36.00" rx="6" fill="#edf5f6" stroke="none"/>
+<text x="48.00" y="318.00" font-size="14" fill="#172b4d" font-weight="700" text-anchor="start">Adam · categorical cross-entropy · 10 training epochs · select minimum validation loss</text>
+</g></svg>

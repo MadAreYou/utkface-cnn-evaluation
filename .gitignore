@@ -1,0 +1,30 @@
+# Research data, model artifacts and local results
+data/
+dataset/
+DATASET/
+UTKFace/
+outputs/
+checkpoints/
+CHECKPOINTS/
+local_split_manifest.csv
+*.jpg
+*.jpeg
+*.png
+*.zip
+*.tar
+*.tar.gz
+*.h5
+*.keras
+*.pb
+*.npy
+*.npz
+saved_model/
+# Environments, secrets, generated files
+.venv/
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="455" viewBox="0 0 960 455" role="img" aria-labelledby="title desc">
+<title id="title">Selected model learning curves</title><desc id="desc">Train and validation loss and accuracy over all ten epochs. The selected minimum-loss checkpoint is at epoch eight.</desc>
+<rect width="959" height="454" x="0.5" y="0.5" fill="#ffffff" rx="12" stroke="#d8e2eb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34.00" y="44.00" font-size="27" fill="#172b4d" font-weight="700" text-anchor="start">Selected model learning curves</text>
+<text x="34.00" y="70.00" font-size="15" fill="#4d627b" font-weight="400" text-anchor="start">Recorded 5 × 5 first-kernel run · 10 epochs · no new training</text>
+<line x1="697.00" y1="43.00" x2="721.00" y2="43.00" stroke="#2855a6" stroke-width="3"/>
+<text x="729.00" y="48.00" font-size="13" fill="#172b4d" font-weight="400" text-anchor="start">Training</text>
+<line x1="810.00" y1="43.00" x2="834.00" y2="43.00" stroke="#b76624" stroke-width="3"/>
+<text x="842.00" y="48.00" font-size="13" fill="#172b4d" font-weight="400" text-anchor="start">Validation</text>
+<text x="70.00" y="109.00" font-size="16" fill="#172b4d" font-weight="700" text-anchor="start">Categorical cross-entropy</text>
+<line x1="70.00" y1="363.00" x2="435.00" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="62.00" y="367.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="end">0.0</text>
+<line x1="70.00" y1="304.75" x2="435.00" y2="304.75" stroke="#d8e2eb" stroke-width="1"/>
+<text x="62.00" y="308.75" font-size="11" fill="#4d627b" font-weight="400" text-anchor="end">0.2</text>
+<line x1="70.00" y1="246.50" x2="435.00" y2="246.50" stroke="#d8e2eb" stroke-width="1"/>
+<text x="62.00" y="250.50" font-size="11" fill="#4d627b" font-weight="400" text-anchor="end">0.4</text>
+<line x1="70.00" y1="188.25" x2="435.00" y2="188.25" stroke="#d8e2eb" stroke-width="1"/>
+<text x="62.00" y="192.25" font-size="11" fill="#4d627b" font-weight="400" text-anchor="end">0.6</text>
+<line x1="70.00" y1="130.00" x2="435.00" y2="130.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="62.00" y="134.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="end">0.8</text>
+<line x1="70.00" y1="130.00" x2="70.00" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="70.00" y="383.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">1</text>
+<line x1="110.56" y1="130.00" x2="110.56" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="110.56" y="383.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">2</text>
+<line x1="151.11" y1="130.00" x2="151.11" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="151.11" y="383.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">3</text>
+<line x1="191.67" y1="130.00" x2="191.67" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="191.67" y="383.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">4</text>
+<line x1="232.22" y1="130.00" x2="232.22" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="232.22" y="383.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">5</text>
+<line x1="272.78" y1="130.00" x2="272.78" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="272.78" y="383.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">6</text>
+<line x1="313.33" y1="130.00" x2="313.33" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="313.33" y="383.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">7</text>
+<line x1="353.89" y1="130.00" x2="353.89" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="353.89" y="383.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">8</text>
+<line x1="394.44" y1="130.00" x2="394.44" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="394.44" y="383.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">9</text>
+<line x1="435.00" y1="130.00" x2="435.00" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="435.00" y="383.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">10</text>
+<polyline points="70.00,177.91 110.56,209.51 151.11,232.80 191.67,265.72 232.22,281.76 272.78,296.68 313.33,308.69 353.89,319.14 394.44,322.27 435.00,326.45" fill="none" stroke="#2855a6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70.00" cy="177.91" r="3" fill="#2855a6"/>
+<circle cx="110.56" cy="209.51" r="3" fill="#2855a6"/>
+<circle cx="151.11" cy="232.80" r="3" fill="#2855a6"/>
+<circle cx="191.67" cy="265.72" r="3" fill="#2855a6"/>
+<circle cx="232.22" cy="281.76" r="3" fill="#2855a6"/>
+<circle cx="272.78" cy="296.68" r="3" fill="#2855a6"/>
+<circle cx="313.33" cy="308.69" r="3" fill="#2855a6"/>
+<circle cx="353.89" cy="319.14" r="3" fill="#2855a6"/>
+<circle cx="394.44" cy="322.27" r="3" fill="#2855a6"/>
+<circle cx="435.00" cy="326.45" r="3" fill="#2855a6"/>
+<polyline points="70.00,160.62 110.56,206.55 151.11,238.13 191.67,268.67 232.22,287.58 272.78,300.40 313.33,301.90 353.89,312.20 394.44,289.14 435.00,301.91" fill="none" stroke="#b76624" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70.00" cy="160.62" r="3" fill="#b76624"/>
+<circle cx="110.56" cy="206.55" r="3" fill="#b76624"/>
+<circle cx="151.11" cy="238.13" r="3" fill="#b76624"/>
+<circle cx="191.67" cy="268.67" r="3" fill="#b76624"/>
+<circle cx="232.22" cy="287.58" r="3" fill="#b76624"/>
+<circle cx="272.78" cy="300.40" r="3" fill="#b76624"/>
+<circle cx="313.33" cy="301.90" r="3" fill="#b76624"/>
+<circle cx="353.89" cy="312.20" r="3" fill="#b76624"/>
+<circle cx="394.44" cy="289.14" r="3" fill="#b76624"/>
+<circle cx="435.00" cy="301.91" r="3" fill="#b76624"/>
+<line x1="353.89" y1="130.00" x2="353.89" y2="363.00" stroke="#087f8c" stroke-width="1.8" stroke-dasharray="5 4"/>
+<circle cx="353.89" cy="312.20" r="5" fill="#087f8c"/>
+<text x="348.89" y="123.00" font-size="12" fill="#087f8c" font-weight="700" text-anchor="end">Epoch 8</text>
+<text x="252.50" y="403.00" font-size="13" fill="#4d627b" font-weight="400" text-anchor="middle">Epoch</text>
+<text x="530.00" y="109.00" font-size="16" fill="#172b4d" font-weight="700" text-anchor="start">Accuracy</text>
+<line x1="530.00" y1="363.00" x2="895.00" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="522.00" y="367.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="end">0%</text>
+<line x1="530.00" y1="304.75" x2="895.00" y2="304.75" stroke="#d8e2eb" stroke-width="1"/>
+<text x="522.00" y="308.75" font-size="11" fill="#4d627b" font-weight="400" text-anchor="end">25%</text>
+<line x1="530.00" y1="246.50" x2="895.00" y2="246.50" stroke="#d8e2eb" stroke-width="1"/>
+<text x="522.00" y="250.50" font-size="11" fill="#4d627b" font-weight="400" text-anchor="end">50%</text>
+<line x1="530.00" y1="188.25" x2="895.00" y2="188.25" stroke="#d8e2eb" stroke-width="1"/>
+<text x="522.00" y="192.25" font-size="11" fill="#4d627b" font-weight="400" text-anchor="end">75%</text>
+<line x1="530.00" y1="130.00" x2="895.00" y2="130.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="522.00" y="134.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="end">100%</text>
+<line x1="530.00" y1="130.00" x2="530.00" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="530.00" y="383.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">1</text>
+<line x1="570.56" y1="130.00" x2="570.56" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="570.56" y="383.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">2</text>
+<line x1="611.11" y1="130.00" x2="611.11" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="611.11" y="383.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">3</text>
+<line x1="651.67" y1="130.00" x2="651.67" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="651.67" y="383.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">4</text>
+<line x1="692.22" y1="130.00" x2="692.22" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="692.22" y="383.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">5</text>
+<line x1="732.78" y1="130.00" x2="732.78" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="732.78" y="383.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">6</text>
+<line x1="773.33" y1="130.00" x2="773.33" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="773.33" y="383.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">7</text>
+<line x1="813.89" y1="130.00" x2="813.89" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="813.89" y="383.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">8</text>
+<line x1="854.44" y1="130.00" x2="854.44" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="854.44" y="383.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">9</text>
+<line x1="895.00" y1="130.00" x2="895.00" y2="363.00" stroke="#d8e2eb" stroke-width="1"/>
+<text x="895.00" y="383.00" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">10</text>
+<polyline points="530.00,216.05 570.56,189.96 611.11,179.71 651.67,161.07 692.22,157.34 732.78,148.33 773.33,143.98 813.89,142.12 854.44,142.43 895.00,139.63" fill="none" stroke="#2855a6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="530.00" cy="216.05" r="3" fill="#2855a6"/>
+<circle cx="570.56" cy="189.96" r="3" fill="#2855a6"/>
+<circle cx="611.11" cy="179.71" r="3" fill="#2855a6"/>
+<circle cx="651.67" cy="161.07" r="3" fill="#2855a6"/>
+<circle cx="692.22" cy="157.34" r="3" fill="#2855a6"/>
+<circle cx="732.78" cy="148.33" r="3" fill="#2855a6"/>
+<circle cx="773.33" cy="143.98" r="3" fill="#2855a6"/>
+<circle cx="813.89" cy="142.12" r="3" fill="#2855a6"/>
+<circle cx="854.44" cy="142.43" r="3" fill="#2855a6"/>
+<circle cx="895.00" cy="139.63" r="3" fill="#2855a6"/>
+<polyline points="530.00,216.21 570.56,190.58 611.11,169.61 651.67,160.29 692.22,157.96 732.78,150.97 773.33,155.63 813.89,146.31 854.44,153.30 895.00,141.65" fill="none" stroke="#b76624" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="530.00" cy="216.21" r="3" fill="#b76624"/>
+<circle cx="570.56" cy="190.58" r="3" fill="#b76624"/>
+<circle cx="611.11" cy="169.61" r="3" fill="#b76624"/>
+<circle cx="651.67" cy="160.29" r="3" fill="#b76624"/>
+<circle cx="692.22" cy="157.96" r="3" fill="#b76624"/>
+<circle cx="732.78" cy="150.97" r="3" fill="#b76624"/>
+<circle cx="773.33" cy="155.63" r="3" fill="#b76624"/>
+<circle cx="813.89" cy="146.31" r="3" fill="#b76624"/>
+<circle cx="854.44" cy="153.30" r="3" fill="#b76624"/>
+<circle cx="895.00" cy="141.65" r="3" fill="#b76624"/>
+<line x1="813.89" y1="130.00" x2="813.89" y2="363.00" stroke="#087f8c" stroke-width="1.8" stroke-dasharray="5 4"/>
+<circle cx="813.89" cy="146.31" r="5" fill="#087f8c"/>
+<text x="808.89" y="123.00" font-size="12" fill="#087f8c" font-weight="700" text-anchor="end">Epoch 8</text>
+<text x="712.50" y="403.00" font-size="13" fill="#4d627b" font-weight="400" text-anchor="middle">Epoch</text>
+<rect x="34.00" y="413.00" width="892.00" height="36.00" rx="6" fill="#edf5f6" stroke="none"/>
+<text x="48.00" y="436.00" font-size="14" fill="#172b4d" font-weight="700" text-anchor="start">Checkpoint: epoch 8, validation loss 0.1744, validation accuracy 93%.</text>
+</g></svg>
